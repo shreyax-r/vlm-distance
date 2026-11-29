@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+logs/
+adapters/
+demo_out/
+submission/
+paper/
+*_smoke*
+*.zip
+*.log
+.DS_Store
+Thumbs.db

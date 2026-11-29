@@ -1,0 +1,14 @@
+# CPU part: reproduce the tables, figures and tests (no GPU, no dataset)
+numpy
+scipy
+matplotlib     # scripts/make_figures.py, scripts/06_extras_analyze.py
+pytest
+pillow
+# GPU part: steps 00 to 05, LoRA training and the demo
+torch
+transformers>=4.50,<5
+peft
+accelerate
+bitsandbytes   # 4-bit base for LoRA training (scripts/03_train_lora.py)
+num2words      # needed by the SmolVLM2 processor
+# optional: opencv-python, only for the demo's --webcam option
